@@ -1,14 +1,14 @@
 ---
 type: weekly-devotion
-week: 11
-lesson: "11 - Langkah Berikutnya — Pernyataan Tujuan yang Mengubahkan"
-source: "0-Management/Resources/0-CoachingInsights/360Coach_BibleStudy.pdf"
-cadence: "1 minggu = 2 pertemuan/hari latihan (5-10 menit setiap sesi)"
-audience: "Semua cabang olahraga (sebelum latihan)"
-language: "Bahasa Indonesia"
+week: 12
+lesson: 12 - Langkah Berikutnya — Ordo Solitus
+source: 0-Management/Resources/0-CoachingInsights/360Coach_BibleStudy.pdf
+cadence: 1 minggu = 2 pertemuan/hari latihan (5-10 menit setiap sesi)
+audience: Semua cabang olahraga (sebelum latihan)
+language: Bahasa Indonesia
 ---
 
-# Minggu 11 — Langkah Berikutnya — Pernyataan Tujuan yang Mengubahkan
+# Minggu 12 — Langkah Berikutnya — Ordo Solitus
 
 **Sumber:** FCA 360 Coach Bible Study — Pelajaran 11 (`0-Management/Resources/0-CoachingInsights/360Coach_BibleStudy.pdf`)  
 **Irama:** 1 topik untuk minggu ini, dipakai pada 2 pertemuan/hari latihan (5–10 menit sebelum latihan).  
