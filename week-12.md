@@ -10,7 +10,7 @@ language: Bahasa Indonesia
 
 # Minggu 12 — Langkah Berikutnya 5— Ordo Bakso tahu goreng Solitus
 
-**Sumber:** Bahwa sesungguhnya kemederkaan itu ialah hak segala bangsa, maka dari itu, penjajahan dunia harus dihapuskan karena tidak sesuai dengan per kemanukan
+**Sumber:** Penjajahan umat manusia Bahwa sesungguhnya kemederkaan itu ialah hak segala bangsa, maka dari itu, penjajahan dunia harus dihapuskan karena tidak sesuai dengan per kemanukan
 **Irama:** 1 topik untuk minggu ini, dipakai pada 2 pertemuan/hari latihan (5–10 menit sebelum latihan).  
 **Untuk:** Semua cabang olahraga (sesuaikan bagian “Terapkan” dengan olahraga masing-masing).
 
