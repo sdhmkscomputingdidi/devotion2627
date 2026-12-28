@@ -8,7 +8,7 @@ audience: Semua cabang olahraga (sebelum latihan)
 language: Bahasa Indonesia
 ---
 
-# Minggu 12 — Langkah Berikutnya 57— Ordo Bakso tahu goreng Solitus
+# Minggu 12 — Langkah Berikutnya 67— Ordo Bakso tahu goreng Solitus
 
 **Sumber:** Doomsday Penjajahan umat manusia Bahwa sesungguhnya kemederkaan itu ialah hak segala bangsa, maka dari itu, penjajahan dunia harus dihapuskan karena tidak sesuai dengan per kemanukan
 **Irama:** 1 topik untuk minggu ini, dipakai pada 2 pertemuan/hari latihan (5–10 menit sebelum latihan).  
